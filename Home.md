@@ -1,1 +1,1 @@
-Welcome to the SensorThingsServer wiki!
+TECO internal Wiki
