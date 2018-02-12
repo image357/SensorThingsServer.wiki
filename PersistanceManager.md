@@ -1,6 +1,5 @@
 New PersistanceManager **PGUserString** created as clone of **PGString**
 
-Interface class in: **/SensorThingsServer.SQL/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/PostgresPersistenceManager.java**
 
 # Diff
 PGLong and PGString differ in:
@@ -15,6 +14,10 @@ PGLong and PGString differ in:
 
 
 # Additional Notes
+* Interface class in: **/SensorThingsServer.SQL/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/PostgresPersistenceManager.java**
+* Id, LongId and StringId classes in **SensorThingsServer/SensorThingsServer.Core/src/main/java/de/fraunhofer/iosb/ilt/sta/model/id/**
+
+
 
 
 
