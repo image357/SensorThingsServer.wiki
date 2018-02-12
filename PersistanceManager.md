@@ -14,5 +14,7 @@ PGLong and PGString differ in:
 * Foldername **stringid** in **SensorThingsServer.SQL.PGString/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/**
 
 
+# Additional Notes
+
 
 
