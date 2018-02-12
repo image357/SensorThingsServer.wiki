@@ -5,7 +5,7 @@ New PersistanceManager **PGUserString** created as clone of **PGString**
 PGLong and PGString differ in:
 * Filename postfix for files in **/src/main/resources/liquibase/**
 * Filename **tablesString.xml** is used in
-    1. */pom.xml**
+    1. **/pom.xml**
     2. **/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/stringid/PostgresPersistenceManagerString.java**
     3. **/src/main/resources/liquibase/tablesUserString.xml**
 * Filename **postgresTriggersString.sql** is used in
