@@ -4,7 +4,8 @@ Interface class in: **/SensorThingsServer.SQL/src/main/java/de/fraunhofer/iosb/i
 
 PGLong and PGString differ in:
 * filename postfix for files in **SensorThingsServer.SQL.PGString/src/main/resources/liquibase/**  
-Filename **tablesString.xml** is used in  
+Filename **tablesString.xml** is used in
+
     1. **SensorThingsServer.SQL.PGString/pom.xml**
     2. **SensorThingsServer.SQL.PGString/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/stringid/PostgresPersistenceManagerString.java**
     3. **SensorThingsServer.SQL.PGString/src/main/resources/liquibase/tablesUserString.xml**
