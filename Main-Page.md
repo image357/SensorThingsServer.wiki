@@ -1,1 +1,0 @@
-TECO internal Wiki
