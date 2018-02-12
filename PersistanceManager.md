@@ -12,4 +12,6 @@ Filename **tablesString.xml** is used in
 Filename **postgresTriggersString.sql** is used in
     1. **SensorThingsServer.SQL.PGString/src/main/resources/liquibase/tablesUserString.xml**
 
+* another point
+
 
