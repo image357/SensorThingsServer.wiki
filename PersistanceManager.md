@@ -16,6 +16,7 @@ PGLong and PGString differ in:
 
 # Diff - global
 * **stringid** also in **SensorThingsServer/src/main/webapp/WEB-INF/web.xml** and **SensorThingsServer/src/main/webapp/META-INF/context.xml** as comments for PersistenceManager options
+* **PostgresPersistenceManagerString** also in **SensorThingsServer/src/main/webapp/WEB-INF/web.xml** and **SensorThingsServer/src/main/webapp/META-INF/context.xml** as comments for PersistenceManager options
 
 
 # Additional Notes
