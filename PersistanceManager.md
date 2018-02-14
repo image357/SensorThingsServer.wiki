@@ -7,9 +7,9 @@ PGLong and PGString differ in:
 * Filename **tablesString.xml** is used in
     1. **/pom.xml**
     2. **/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/stringid/PostgresPersistenceManagerString.java**
-    3. **/src/main/resources/liquibase/tablesUserString.xml**
+    3. **/src/main/resources/liquibase/tablesString.xml**
 * Filename **postgresTriggersString.sql** is used in
-    1. **/src/main/resources/liquibase/tablesUserString.xml**
+    1. **/src/main/resources/liquibase/tablesString.xml**
 * Foldername **stringid** in **/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/**
 * Filename postfix of files **PathSqlBuilderString.java** and **PostgresPersistenceManagerString.java** (class name / package used in several files)
 
