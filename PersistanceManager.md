@@ -14,6 +14,10 @@ PGLong and PGString differ in:
 * Filename postfix of files **PathSqlBuilderString.java** and **PostgresPersistenceManagerString.java** (class name / package used in several files)
 
 
+# Diff - global
+* **stringid** also in **SensorThingsServer/src/main/webapp/WEB-INF/web.xml** and **SensorThingsServer/src/main/webapp/META-INF/context.xml** as comments for PersistenceManager options
+
+
 # Additional Notes
 * Interface class in: **/SensorThingsServer.SQL/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/PostgresPersistenceManager.java**
 * Id, LongId and StringId classes in **SensorThingsServer/SensorThingsServer.Core/src/main/java/de/fraunhofer/iosb/ilt/sta/model/id/**
