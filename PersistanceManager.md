@@ -21,7 +21,9 @@ PGLong and PGString differ in:
 
 
 # Additional Notes
-* Interface class in: **/SensorThingsServer.SQL/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/PostgresPersistenceManager.java**
+* Postgres interface class in: **/SensorThingsServer.SQL/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/postgres/PostgresPersistenceManager.java**
+* Interface class in: **/SensorThingsServer.Core/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/PersistenceManger.java**
+* Parent in: **/SensorThingsServer.Core/src/main/java/de/fraunhofer/iosb/ilt/sta/persistence/AbstractPersistenceManager.java**
 * Id, LongId and StringId classes in **SensorThingsServer/SensorThingsServer.Core/src/main/java/de/fraunhofer/iosb/ilt/sta/model/id/**
 
 
