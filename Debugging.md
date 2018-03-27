@@ -14,5 +14,5 @@ curl -X POST -H "Content-Type: application/json" -d @./exampleThing1.json "http:
 curl -X POST -H "Content-Type: application/json" -d @./exampleBoth1.json "http://192.168.56.101:8084/FROST-Server/v1.0/Things"
 
 # Create Datastream for Thing:
-curl -X POST -H "Content-Type: application/json" -d @./exampleDatastream1.json "http://192.168.56.101:8084/FROST-Server/v1.0/Things(<PUT ID HERE>)/Datastreams"
+curl -X POST -H "Content-Type: application/json" -d @./exampleDatastream1.json "http://192.168.56.101:8084/FROST-Server/v1.0/Things('<PUT ID HERE>')/Datastreams"
 ```
