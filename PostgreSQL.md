@@ -1,2 +1,2 @@
 username: sensorthings  
-password: sensorthings123
+password: ChangeMe
