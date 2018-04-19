@@ -3,6 +3,7 @@ This will create a FROST-Server instance with user defined ids for things and da
 
 ## Install
 ```bash
+rm -rf docker-setup && \
 git clone https://github.com/image357/docker-SensorThingsServer.git docker-setup && \
 docker-compose -f ./docker-setup/docker-compose.yml up --build -d
 ```
