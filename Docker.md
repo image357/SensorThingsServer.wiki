@@ -1,5 +1,5 @@
 # User Defined ID
-This will create a FROST-Server instance with user defined ids for things and datastreams via the **"properties"** field **"@iot.id"**.
+This will create a FROST-Server instance with user defined ids for things and datastreams via the field **"@iot.id"**.
 
 ## Install
 ```bash
